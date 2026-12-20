@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New campaign, Osmos Ads</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="admin-bar">
+    <div class="admin-bar-inner">
+      <div class="admin-title">Osmos Ads <span class="admin-sep">/</span> Tracking pages</div>
+      <nav class="admin-nav" aria-label="Demo screens">
+        <a href="tracking.html">Tracking page</a>
+        <a href="merchant.html">Merchant setup</a>
+        <a href="brand.html" class="current">Brand portal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin">
+    <section class="card" id="campaigns" style="margin:0 0 26px" hidden></section>
+
+    <h1 class="page-title">New campaign</h1>
+
+    <div class="workspace">
+      <form id="form" novalidate>
+
+        <section class="card">
+          <h2>Brand</h2>
+          <div class="field-grid">
+            <label class="field"><span class="field-label">Brand name</span>
+              <input class="input" id="brand-name" maxlength="30" autocomplete="off"></label>
+            <label class="field"><span class="field-label">What you sell</span>
+              <select class="select" id="brand-category"></select></label>
+            <label class="field"><span class="field-label">Product to open on click</span>
+              <input class="input" id="product-name" maxlength="50" autocomplete="off"></label>
+            <label class="field"><span class="field-label">Price in ₹</span>
+              <input class="input" id="product-price" type="number" min="0"></label>
+          </div>
+          <div class="field"><span class="field-label">Brand colour</span>
+            <div class="swatches" id="swatches"></div></div>
+          <div class="field"><span class="field-label">Entrance</span>
+            <label class="check" style="padding:0"><input type="checkbox" id="entrance"> Flying mascot when the parcel reaches a new stop</label></div>
+        </section>
+
+        <section class="card">
+          <h2>Shoppers who bought</h2>
+          <div class="check-grid" id="audience"></div>
+        </section>
+
+        <section class="card">
+          <h2>One line for each moment</h2>
+          <div class="field"><span class="field-label">Live details you can add to a line</span>
+            <div class="token-row" id="tokens"></div></div>
+          <hr class="rule" style="margin:16px 0">
+          <div id="moments"></div>
+        </section>
+
+        <section class="card">
+          <h2>Budget</h2>
+          <div class="field-grid">
+            <label class="field"><span class="field-label">Daily budget in ₹</span>
+              <input class="input" id="budget" type="number" min="0"></label>
+            <label class="field"><span class="field-label">Bid for 1,000 views in ₹</span>
+              <input class="input" id="bid" type="number" min="1"></label>
+          </div>
+        </section>
+
+      </form>
+
+      <!-- The shopper's view of the line, and the launch action. They stay on screen while the brand writes. -->
+      <aside class="side">
+        <div class="side-label">On a tracking page</div>
+        <div class="chips" id="preview-moments"></div>
+        <div class="preview-frame" id="preview"></div>
+
+        <section class="card">
+          <div id="summary"></div>
+          <button class="btn btn-primary btn-block" type="submit" form="form" style="margin-top:14px">Launch campaign</button>
+          <div class="form-message" id="form-message" role="status"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script type="module" src="js/brand.js"></script>
+</body>
+</html>

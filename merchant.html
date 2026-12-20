@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Osmos Delivery Tracker, Northfold admin</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="admin-bar">
+    <div class="admin-bar-inner">
+      <div class="admin-title">Northfold <span class="admin-sep">/</span> Apps</div>
+      <nav class="admin-nav" aria-label="Demo screens">
+        <a href="tracking.html">Tracking page</a>
+        <a href="merchant.html" class="current">Merchant setup</a>
+        <a href="brand.html">Brand portal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin">
+    <h1 class="page-title">Osmos Delivery Tracker</h1>
+    <ol class="steps" id="steps"></ol>
+
+    <div class="workspace">
+      <!-- The step the merchant is on. -->
+      <div id="view"></div>
+
+      <!-- What the shopper sees at this step. -->
+      <aside class="side">
+        <div class="side-label">Your Order status page</div>
+        <div class="preview-frame" id="preview"></div>
+      </aside>
+    </div>
+  </main>
+
+  <script type="module" src="js/merchant.js"></script>
+</body>
+</html>

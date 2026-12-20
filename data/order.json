@@ -1,0 +1,93 @@
+{
+  "merchant": {
+    "client_id": "northfold-demo",
+    "name": "Northfold",
+    "sells": ["coffee-equipment", "kitchen"]
+  },
+  "order": {
+    "name": "#1042",
+    "placed_on": "20 Dec",
+    "customer_initials": "AM",
+    "items": [
+      {
+        "title": "Pour-over kettle, 600 ml",
+        "variant": "Matte black",
+        "short_name": "kettle",
+        "price": 3499,
+        "category": "coffee-equipment"
+      }
+    ],
+    "shipping": 0
+  },
+  "route": {
+    "stops": ["Pune", "Hubli", "Bengaluru", "Home"],
+    "origin": "Pune",
+    "destination": "Bengaluru",
+    "distance_km": 840
+  },
+  "scenarios": [
+    {
+      "id": "confirmed",
+      "label": "Confirmed",
+      "headline": "Arriving Thursday",
+      "status_label": "Confirmed",
+      "detail": "We are preparing this item for shipping.",
+      "icon": "check",
+      "progress": 0,
+      "signals": { "status": "confirmed", "days_left": 3, "hub_city": null, "visits_today": 1, "delay_days": 0, "new_scan": false }
+    },
+    {
+      "id": "reached_hub",
+      "label": "Reached hub",
+      "headline": "Arriving Thursday",
+      "status_label": "On its way",
+      "detail": "Reached Hubli hub on 22 Dec",
+      "icon": "truck",
+      "progress": 33.333,
+      "signals": { "status": "in_transit", "days_left": 2, "hub_city": "Hubli", "visits_today": 1, "delay_days": 0, "new_scan": true },
+      "previous_progress": 0
+    },
+    {
+      "id": "checked_again",
+      "label": "Checked again",
+      "headline": "Arriving Thursday",
+      "status_label": "On its way",
+      "detail": "No new update since 22 Dec",
+      "icon": "truck",
+      "progress": 33.333,
+      "signals": { "status": "in_transit", "days_left": 2, "hub_city": "Hubli", "visits_today": 4, "delay_days": 0, "new_scan": false }
+    },
+    {
+      "id": "delayed",
+      "label": "Delayed",
+      "headline": "Now arriving Friday",
+      "status_label": "Delayed",
+      "detail": "Held at Hubli hub on 23 Dec",
+      "icon": "clock",
+      "progress": 33.333,
+      "signals": { "status": "in_transit", "days_left": 2, "hub_city": "Hubli", "visits_today": 2, "delay_days": 1, "new_scan": false }
+    },
+    {
+      "id": "out_for_delivery",
+      "label": "Out for delivery",
+      "headline": "Arriving today",
+      "status_label": "Out for delivery",
+      "detail": "Left Bengaluru hub at 9:40 am",
+      "icon": "truck",
+      "progress": 84,
+      "signals": { "status": "out_for_delivery", "days_left": 0, "hub_city": "Bengaluru", "visits_today": 1, "delay_days": 0, "new_scan": true },
+      "previous_progress": 66.667
+    },
+    {
+      "id": "delivered",
+      "label": "Delivered",
+      "headline": "Delivered",
+      "status_label": "Delivered",
+      "detail": "Today, 2:14 pm",
+      "icon": "home",
+      "progress": 100,
+      "signals": { "status": "delivered", "days_left": 0, "hub_city": null, "visits_today": 1, "delay_days": 0, "new_scan": true },
+      "previous_progress": 84
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brand page</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body style="background:#ffffff">
+
+  <!-- Where a click on the ad goes. The brand, product, and price come from the link. -->
+  <main class="landing">
+    <div class="landing-brand" id="brand"></div>
+    <div class="landing-art" id="art"></div>
+    <h1 id="product"></h1>
+    <div class="landing-price" id="price"></div>
+    <span class="btn btn-primary btn-block">Add to cart</span>
+  </main>
+
+  <script type="module">
+    import { markSVG, wordmarkClass } from './js/brand-marks.js';
+
+    const query = new URLSearchParams(location.search);
+    const brand = query.get('brand') || 'Brand';
+    const color = /^[0-9a-fA-F]{6}$/.test(query.get('color') || '') ? '#' + query.get('color') : '#1a1a1a';
+    const price = Number(query.get('price')) || 0;
+    const mark = query.get('mark');
+
+    document.title = brand;
+    document.body.style.setProperty('--brand', color);
+
+    // The logo comes from the list of known marks, never from the link itself.
+    const name = document.createElement('span');
+    name.className = wordmarkClass(query.get('type'));
+    name.textContent = brand;
+    const head = document.getElementById('brand');
+    head.innerHTML = markSVG(mark, 18);
+    head.append(name);
+
+    const art = document.getElementById('art');
+    art.style.background = color;
+    if (markSVG(mark, 96)) art.innerHTML = markSVG(mark, 96);
+    else art.textContent = brand.charAt(0).toUpperCase();
+
+    document.getElementById('product').textContent = query.get('product') || '';
+    document.getElementById('price').textContent = price ? '₹' + price.toLocaleString('en-IN') : '';
+  </script>
+</body>
+</html>

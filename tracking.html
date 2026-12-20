@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order #1042, Northfold</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="has-demo">
+
+  <header class="store-header">
+    <div class="store-header-inner">
+      <div class="store-brand">
+        <a class="store-name" id="store-name" href="index.html">Northfold</a>
+        <div class="avatar" id="avatar">AM</div>
+      </div>
+      <nav class="store-tabs" aria-label="Account">
+        <span class="current">Orders</span>
+        <span>Profile</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="order-page">
+    <div class="order-head">
+      <div>
+        <div class="order-title">
+          <span id="back-icon"></span>
+          <h1 id="order-name">Order #1042</h1>
+        </div>
+        <div class="order-date" id="order-date">Confirmed 20 Dec</div>
+      </div>
+      <span class="btn">Buy again</span>
+    </div>
+
+    <!-- The shipment card. The Osmos block goes in its app slot. -->
+    <section id="shipment" aria-live="polite"></section>
+
+    <section class="card" id="summary"></section>
+
+    <section class="card">
+      <dl>
+        <div class="info-row"><dt>Contact</dt><dd>aarav@example.com</dd></div>
+        <div class="info-row"><dt>Ship to</dt><dd>Aarav Mehta<br>14 Lake View Road, Indiranagar<br>Bengaluru 560038</dd></div>
+        <div class="info-row"><dt>Method</dt><dd>Standard delivery</dd></div>
+      </dl>
+    </section>
+
+    <footer class="store-footer">
+      <span>Return policy</span>
+      <span>Privacy policy</span>
+      <span>Terms of service</span>
+    </footer>
+  </main>
+
+  <aside class="demo" id="demo" data-open="true" aria-label="Demo controls"></aside>
+
+  <script type="module" src="js/tracking.js"></script>
+  <script type="module" src="js/demo-panel.js"></script>
+</body>
+</html>

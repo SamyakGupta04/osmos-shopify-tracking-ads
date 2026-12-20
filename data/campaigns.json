@@ -1,0 +1,97 @@
+{
+  "campaigns": [
+    {
+      "id": "cmp_moka_hills",
+      "status": "live",
+      "brand": { "name": "Moka Hills", "color": "#a8481f", "icon": "bean", "type": "serif" },
+      "category": "coffee-tea",
+      "target_categories": ["coffee-equipment"],
+      "bid_cpm": 240,
+      "entrance": "mascot",
+      "landing_url": "landing.html?brand=Moka%20Hills&product=Chikmagalur%20medium%20roast%2C%20250%20g&price=449&color=a8481f&mark=bean&type=serif",
+      "lines": {
+        "waiting": "{days_left} more mornings of instant coffee. Be brave.",
+        "reached_hub": "Your {product} made it to {hub_city}. Our beans grow a few hours south. They waved.",
+        "checked_again": "Check number {visits_today} today. You need a coffee. Oh. Right.",
+        "delayed": "Running late. We know. Your first bag of beans is on us.",
+        "out_for_delivery": "Your last bad coffee is happening right now.",
+        "delivered": "The {product} is home. The beans are not. Yet."
+      },
+      "cta": { "delayed": "Claim" }
+    },
+    {
+      "id": "cmp_spout",
+      "status": "live",
+      "brand": { "name": "Spout & Co.", "color": "#2f4858", "icon": "spout", "type": "caps" },
+      "category": "coffee-equipment",
+      "target_categories": ["coffee-equipment"],
+      "bid_cpm": 400,
+      "landing_url": "landing.html?brand=Spout%20%26%20Co.&product=Gooseneck%20kettle%2C%20900%20ml&price=2999&color=2f4858&mark=spout&type=caps",
+      "lines": {
+        "waiting": "{days_left} more days for a kettle? Ours leave the warehouse tonight.",
+        "checked_again": "Check number {visits_today}. A Spout kettle would be boiling by now.",
+        "delayed": "Late kettle? Ours are never late. Just saying."
+      },
+      "cta": {}
+    },
+    {
+      "id": "cmp_kumbha",
+      "status": "live",
+      "brand": { "name": "Kumbha Sleep", "color": "#3b3f8f", "icon": "moon", "type": "rounded" },
+      "category": "home-furnishing",
+      "target_categories": ["*"],
+      "bid_cpm": 120,
+      "landing_url": "landing.html?brand=Kumbha%20Sleep&product=Cloud%20mattress%2C%20queen&price=18999&color=3b3f8f&mark=moon&type=rounded",
+      "lines": {
+        "waiting": "{days_left} more sleeps. Kumbhakarna would sleep through all of them.",
+        "checked_again": "Visit number {visits_today} today. Sleep on it. It comes faster.",
+        "delivered": "It is here. You can stop refreshing and start sleeping."
+      },
+      "cta": {}
+    },
+    {
+      "id": "cmp_pigeon_air",
+      "status": "live",
+      "brand": { "name": "Pigeon Air", "color": "#0b6fa4", "icon": "plane", "type": "italic" },
+      "category": "travel",
+      "target_categories": ["*"],
+      "bid_cpm": 110,
+      "landing_url": "landing.html?brand=Pigeon%20Air&product=Pune%20to%20Bengaluru%2C%20one%20way&price=2899&color=0b6fa4&mark=plane&type=italic",
+      "lines": {
+        "waiting": "Your parcel has not left {origin} yet. You could.",
+        "reached_hub": "Your parcel took the road to {hub_city}. You can take the window seat.",
+        "out_for_delivery": "{origin} to {destination}: 3 days for your parcel. 90 minutes for you."
+      },
+      "cta": {}
+    },
+    {
+      "id": "cmp_kosh",
+      "status": "live",
+      "brand": { "name": "Kosh", "color": "#1f3a2e", "icon": "card", "type": "mono" },
+      "category": "finance",
+      "target_categories": ["*"],
+      "bid_cpm": 100,
+      "landing_url": "landing.html?brand=Kosh&product=Kosh%20rewards%20credit%20card&price=0&color=1f3a2e&mark=card&type=mono",
+      "lines": {
+        "out_for_delivery": "Paying on delivery? Use Kosh. The 2% back arrives before the parcel does.",
+        "delivered": "Your parcel travelled {distance_km} km and earned 0 points. We did the maths. It hurts."
+      },
+      "cta": {}
+    },
+    {
+      "id": "cmp_crunchwala",
+      "status": "live",
+      "brand": { "name": "Crunchwala", "color": "#b3261e", "icon": "burst", "type": "heavy" },
+      "category": "food-snacks",
+      "target_categories": ["*"],
+      "bid_cpm": 90,
+      "landing_url": "landing.html?brand=Crunchwala&product=Masala%20chips%2C%20party%20pack&price=99&color=b3261e&mark=burst&type=heavy",
+      "lines": {
+        "waiting": "{days_left} days of waiting calls for snacks. We have snacks.",
+        "checked_again": "Refresh number {visits_today}. Stress-snacking is valid. Ours arrive in 10 minutes.",
+        "out_for_delivery": "Your parcel is in the last mile. Our chips do it in 10 minutes."
+      },
+      "cta": {}
+    }
+  ]
+}
